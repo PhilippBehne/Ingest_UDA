@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# PDFs (zu groß, extern beschaffbar)
+data/src/pdfs/
+data/selections/*/fin_docs_*/
+
+# Pipeline-Output (reproduzierbar)
+data/selections/*/docling_output/
+data/selections/*/vector_db_*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude Code
+CLAUDE.md
+.claude/
